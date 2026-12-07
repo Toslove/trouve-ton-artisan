@@ -1,0 +1,19 @@
+// Couleurs de la charte graphique
+$primary: #0074c7;
+$secondary: #00497c;
+$light: #f1f8fc;
+$dark: #384050;
+$danger: #cd2c2e;
+$success: #82b864;
+
+// Configuration générale
+$body-bg: #ffffff;
+$body-color: $dark;
+$font-family-sans-serif: "Graphik", Arial, sans-serif;
+
+// Personnalisation des composants Bootstrap
+$border-radius: 0.5rem;
+$border-radius-lg: 1rem;
+$link-color: $primary;
+$btn-padding-y: 0.65rem;
+$btn-padding-x: 1.25rem;
