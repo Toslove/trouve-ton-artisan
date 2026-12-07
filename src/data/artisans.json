@@ -1,0 +1,98 @@
+[
+  {
+    "id": "1",
+    "name": "Atelier du Bois",
+    "specialty": "Menuisier",
+    "note": 4.8,
+    "location": "Lyon",
+    "category": "Bâtiment",
+    "about": "Artisan spécialisé dans la menuiserie et la fabrication de meubles sur mesure.",
+    "email": "menuiserie@example.com",
+    "website": "",
+    "top": true
+  },
+  {
+    "id": "2",
+    "name": "Électricité des Alpes",
+    "specialty": "Électricien",
+    "note": 4.5,
+    "location": "Grenoble",
+    "category": "Bâtiment",
+    "about": "Installation, rénovation et dépannage électrique pour les particuliers et les professionnels.",
+    "email": "electricite@example.com",
+    "website": "",
+    "top": false
+  },
+  {
+    "id": "3",
+    "name": "L'Atelier des Saveurs",
+    "specialty": "Boulanger",
+    "note": 4.9,
+    "location": "Annecy",
+    "category": "Alimentation",
+    "about": "Fabrication artisanale de pains, viennoiseries et pâtisseries.",
+    "email": "boulangerie@example.com",
+    "website": "",
+    "top": true
+  },
+  {
+    "id": "4",
+    "name": "Les Délices du Rhône",
+    "specialty": "Pâtissier",
+    "note": 4.6,
+    "location": "Valence",
+    "category": "Alimentation",
+    "about": "Création de pâtisseries artisanales pour toutes les occasions.",
+    "email": "patisserie@example.com",
+    "website": "",
+    "top": false
+  },
+  {
+    "id": "5",
+    "name": "Créations du Forez",
+    "specialty": "Céramiste",
+    "note": 4.7,
+    "location": "Saint-Étienne",
+    "category": "Fabrication",
+    "about": "Conception et fabrication d'objets décoratifs en céramique.",
+    "email": "ceramique@example.com",
+    "website": "",
+    "top": true
+  },
+  {
+    "id": "6",
+    "name": "Métal et Tradition",
+    "specialty": "Ferronnier",
+    "note": 4.4,
+    "location": "Clermont-Ferrand",
+    "category": "Fabrication",
+    "about": "Fabrication artisanale de structures et d'objets métalliques sur mesure.",
+    "email": "ferronnerie@example.com",
+    "website": "",
+    "top": false
+  },
+  {
+    "id": "7",
+    "name": "Style et Élégance",
+    "specialty": "Coiffeur",
+    "note": 4.6,
+    "location": "Chambéry",
+    "category": "Services",
+    "about": "Services de coiffure et conseils personnalisés.",
+    "email": "coiffure@example.com",
+    "website": "",
+    "top": false
+  },
+  {
+    "id": "8",
+    "name": "Auto Service Ardèche",
+    "specialty": "Mécanicien",
+    "note": 4.5,
+    "location": "Privas",
+    "category": "Services",
+    "about": "Entretien, diagnostic et réparation de véhicules automobiles.",
+    "email": "mecanique@example.com",
+    "website": "",
+    "top": false
+  }
+]
