@@ -1,3 +1,4 @@
+import logo from "../assets/images/logo.png";
 import { useState } from "react";
 import { Link, NavLink, useNavigate } from "react-router-dom";
 
@@ -21,10 +22,15 @@ function Header() {
         aria-label="Navigation principale"
       >
         <div className="container">
-          <Link className="navbar-brand brand-logo" to="/">
-            <i className="bi bi-tools" aria-hidden="true"></i>
-            <span>Trouve ton artisan</span>
-          </Link>
+        <Link className="navbar-brand" to="/">
+         <img
+             src={logo}
+            alt="Trouve ton artisan - Accueil"
+            className="site-logo"
+            width="220"
+             height="48"
+         />
+        </Link>
 
           <button
             className="navbar-toggler"
