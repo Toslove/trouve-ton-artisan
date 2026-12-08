@@ -2,6 +2,7 @@ import { Routes, Route } from "react-router-dom";
 
 import Header from "./components/Header.jsx";
 import Footer from "./components/Footer.jsx";
+import SEO from "./components/SEO.jsx";
 import ScrollToTop from "./components/ScrollToTop.jsx";
 
 import Home from "./pages/Home.jsx";
@@ -13,9 +14,9 @@ import NotFound from "./pages/NotFound.jsx";
 function App() {
   return (
     <>
-      <ScrollToTop />
-
-      <Header />
+      <SEO />
+<ScrollToTop />
+<Header />
 
       <Routes>
         <Route path="/" element={<Home />} />

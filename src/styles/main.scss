@@ -501,3 +501,107 @@ textarea {
     min-height: 300px;
   }
 }
+
+// =============================
+// IDENTITE VISUELLE
+// =============================
+
+.site-logo {
+  display: block;
+  width: 220px;
+  max-width: 100%;
+  height: auto;
+}
+
+@media (max-width: 767.98px) {
+  .site-logo {
+    width: 180px;
+  }
+}
+
+@media (max-width: 375px) {
+  .site-logo {
+    width: 150px;
+  }
+}
+
+// =============================
+// ILLUSTRATION PAGE 404
+// =============================
+
+.error-illustration {
+  display: block;
+  width: 100%;
+  max-width: 420px;
+  height: auto;
+  margin: 0 auto 1.5rem;
+}
+
+.not-found-page {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+// =============================
+// RESPONSIVE ET ACCESSIBILITE
+// =============================
+
+main {
+  min-width: 0;
+}
+
+.artisan-card,
+.artisan-information,
+.contact-panel {
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 767.98px) {
+
+  .section-padding {
+    padding: 2rem 0;
+  }
+
+  .section-title {
+    margin-bottom: 1.5rem;
+  }
+
+  h1 {
+    font-size: 1.85rem;
+  }
+
+  h2 {
+    font-size: 1.5rem;
+  }
+
+  h3 {
+    font-size: 1.2rem;
+  }
+
+  .home-hero {
+    padding: 3rem 0;
+  }
+
+  .contact-panel,
+  .artisan-information {
+    padding: 1.25rem;
+  }
+
+  .form-control,
+  .btn {
+    min-height: 44px;
+  }
+
+  .form-control {
+    font-size: 16px;
+  }
+
+  .site-footer {
+    text-align: center;
+  }
+
+  .category-filters {
+    flex-wrap: wrap;
+  }
+}
